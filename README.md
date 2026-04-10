@@ -15,26 +15,26 @@ What I Learned
 
 This project helped me understand and practice:
 
-Python modules (random, string)
-User input handling
-Conditional statements (if)
-Loops (for)
-String manipulation
-Basic security concepts (password strength & randomness)
+1. Python modules (random, string)
+2. User input handling
+3. Conditional statements (if)
+4. Loops (for)
+5. String manipulation
+6. Basic security concepts (password strength & randomness)
 
 How It Works
 
-The user enters the desired password length
-The user selects which character types to include
-The program builds a pool of characters
-A random password is generated using that pool
+1. The user enters the desired password length
+2. The user selects which character types to include
+3. The program builds a pool of characters
+4. A random password is generated using that pool
 
 Example
 
-Enter password length: 12
-Include letters? (y/n): y
-Include numbers? (y/n): y
-Include symbols? (y/n): y
+1. Enter password length: 12
+2. Include letters? (y/n): y
+3. Include numbers? (y/n): y
+4. Include symbols? (y/n): y
 
 Output:
 Your password is: A9$fL2@pQ1!z
